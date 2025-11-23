@@ -1,20 +1,722 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>App</title>
+    <title>Creators Advent</title>
     <link
       rel="stylesheet"
       href="node_modules/modern-normalize/modern-normalize.css"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper/css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/vanilla-infinite-marquee@1.0.12/infinite-marquee.min.css"
+    />
     <link rel="stylesheet" href="./src/css/styles.css" />
   </head>
   <body>
-    <header class="header"><div class="container"></div></header>
     <main>
-      <section></section>
+      <section class="hero">
+        <div class="container">
+          <div class="advent-top-info">
+            <div class="advent-top-item">
+              <span class="advent-top-label">Перший урок:</span>
+              <span class="advent-top-value">1 грудня</span>
+            </div>
+            <div class="advent-top-item">
+              <span class="advent-top-label">Продажі адвенту</span>
+              <span class="advent-top-value">відкрито</span>
+            </div>
+            <div class="advent-top-item">
+              <span class="advent-top-label">Тривалість:</span>
+              <span class="advent-top-value">25 днів</span>
+            </div>
+          </div>
+          <div class="advent-content">
+            <h1 class="advent-title">
+              Creator’s <span class="title-span">Advent</span>
+            </h1>
+            <div class="advent-subtitle">
+              <span>25 днів — 25 уроків по блогінгу</span>
+            </div>
+            <p class="advent-text">
+              Гарячі та найсвіжіші прийоми ведення соцмереж, які піднімуть твій
+              блог у 2026 році
+            </p>
+            <button class="advent-btn" type="button">ПРИДБАТИ ДОСТУП</button>
+          </div>
+        </div>
+        <picture
+          ><source
+            srcset="
+              ./src/img/hero/author-1x.png 1x,
+              ./src/img/hero/author-2x.png 2x
+            " />
+          <img class="hero-img" src="./src/img/hero/author-1x.png" alt="img"
+        /></picture>
+        <picture
+          ><source
+            srcset="
+              ./src/img/hero/bow-1x.png 1x,
+              ./src/img/hero/bow-2x.png 2x
+            " />
+          <img class="hero-img is-2" src="./src/img/hero/bow-1x.png" alt="img"
+        /></picture>
+        <picture
+          ><source
+            srcset="
+              ./src/img/hero/tree-1x.png 1x,
+              ./src/img/hero/tree-2x.png 2x
+            " />
+          <img class="hero-img is-3" src="./src/img/hero/tree-1x.png" alt="img"
+        /></picture>
+      </section>
+      <section class="advent-format">
+        <div class="container">
+          <img
+            class="format-title-bow"
+            src="./src/img/format/format-title-img.svg"
+            alt="title-bow"
+          />
+          <h2 class="format-title">Святковий формат</h2>
+          <p class="format-subtitle">для серйозних знань</p>
+          <div class="format-frame">
+            <h3 class="frame-title">Creator’s Advent — це адвент-календар,</h3>
+            <p class="frame-text margin">
+              у якому кожен день дає суперцінний інструмент для твого блогу,
+              який ти <span class="highlight">можеш одразу застосувати</span>
+            </p>
+            <p class="frame-text">
+              Щодня з 1 до 25 грудня ти будеш бачити новий урок. Жодних дрібниць
+              і жодних “пробників” — тільки актуальні та робочі методи
+            </p>
+          </div>
+          <picture
+            ><source
+              srcset="
+                ./src/img/format/tree-1x.png 1x,
+                ./src/img/format/tree-2x.png 2x
+              " />
+            <img
+              class="format-tree"
+              src="./src/img/format/tree-1x.png"
+              alt="img"
+          /></picture>
+          <p class="format-mid-text">
+            З адвентом ти отримаєш знання й інсайти, що реально можуть змінити
+            все
+          </p>
+          <img
+            class="step-arrow"
+            src="./src/img/format/format-arrow.svg"
+            alt="arrow"
+          />
+          <div class="format-steps">
+            <div class="step-item">
+              Від гарячих трендів 2026 року — до evergreen-форматів, які завжди
+              працюють
+            </div>
+            <img
+              class="step-arrow"
+              src="./src/img/format/format-arrow.svg"
+              alt="arrow"
+            />
+            <div class="step-item">
+              Від фішок візуалу — до побудови справжнього зв’язку з блогом
+            </div>
+            <img
+              class="step-arrow"
+              src="./src/img/format/format-arrow.svg"
+              alt="arrow"
+            />
+            <div class="step-item">
+              Десь буде просто, десь складно, але як завжди - ефективно
+            </div>
+          </div>
+        </div>
+        <img
+          class="format-bg-right"
+          src="./src/img/format/format-bg-01.svg"
+          alt="format-bg"
+        />
+        <img
+          class="format-bg-left"
+          src="./src/img/format/format-bg-02.svg"
+          alt="format-bg"
+        />
+      </section>
+      <section class="advent-who">
+        <div class="container">
+          <h2 class="who-title">Кому підійде</h2>
+          <h3 class="who-subtitle">Creator’s Advent?</h3>
+          <ul class="who-list">
+            <li class="who-item">
+              <img
+                class="who-icon"
+                src="./src/img/who/item-slash.svg"
+                alt="icon"
+              />
+              <p class="who-text">
+                <strong>Практикуючим блогерам</strong>, які хочуть освіжити блог
+                новими прийомами та залучити більше аудиторії
+              </p>
+            </li>
+            <li class="who-item">
+              <img
+                class="who-icon"
+                src="./src/img/who/item-slash.svg"
+                alt="icon"
+              />
+              <p class="who-text">
+                <strong>Новачкам</strong>, які мріють швидко бустанути соцмережі
+                без хаотичного пошуку свого формату
+              </p>
+            </li>
+            <li class="who-item">
+              <img
+                class="who-icon"
+                src="./src/img/who/item-slash.svg"
+                alt="icon"
+              />
+              <p class="who-text">
+                <strong>Власникам брендів та експертам</strong>, яким потрібен
+                сильний контент для продажів і міцніших зв’язків з аудиторією
+              </p>
+            </li>
+          </ul>
+          <button class="advent-btn" type="button">ПРИДБАТИ ДОСТУП</button>
+        </div>
+      </section>
+      <section class="advent-content-list">
+        <img
+          class="content-right-img"
+          src="./src/img/who/who-img-right.svg"
+          alt="img"
+        />
+        <div class="container">
+          <h2 class="content-title">Наповнення</h2>
+          <h3 class="content-subtitle">Creator’s Advent</h3>
+          <ul class="content-grid">
+            <li class="c-item">
+              <span>/ 01</span>
+              <p>Мікроформати: тренди, який очікує у 2026 і розквітне у 2026</p>
+            </li>
+            <li class="c-item">
+              <span>/ 02</span>
+              <p>
+                Прийом Reels з виграшем: 9 способів використати їх на максимум
+              </p>
+            </li>
+            <li class="c-item">
+              <span>/ 03</span>
+              <p>Як будувати невидимі зв’язки з вашим блогом</p>
+            </li>
+            <li class="c-item">
+              <span>/ 04</span>
+              <p>Конфлікти у блозі – чому це важливо</p>
+            </li>
+            <li class="c-item">
+              <span>/ 05</span>
+              <p>Тренди фотопостів: що заходить, а що ні?</p>
+            </li>
+            <li class="c-item">
+              <span>/ 06</span>
+              <p>
+                Заспокійливий урок: наведемо серцю блогу та прибиремо все, які є
+                нормою
+              </p>
+            </li>
+            <li class="c-item">
+              <span>/ 07</span>
+              <p>Критерії рекламної привабливості для брендів</p>
+            </li>
+            <li class="c-item">
+              <span>/ 08</span>
+              <p>5 вічних тем, які адаптуються для будь-якої контент</p>
+            </li>
+            <li class="c-item">
+              <span>/ 09</span>
+              <p>Як розкачати свій Threads</p>
+            </li>
+            <li class="c-item">
+              <span>/ 10</span>
+              <p>
+                Як обрати теми для YouTube: 5 ідей для перших (не тільки!)
+                роликів
+              </p>
+            </li>
+            <li class="c-item">
+              <span>/ 11</span>
+              <p>Схема заголовків, яка завжди працює</p>
+            </li>
+            <li class="c-item">
+              <span>/ 12</span>
+              <p>Моя схема трансформації лайфстайлу в блозі</p>
+            </li>
+            <li class="c-item">
+              <span>/ 13</span>
+              <p>Обробка фото та відео без застосунків</p>
+            </li>
+            <li class="c-item">
+              <span>/ 14</span>
+              <p>Як підібрати цифру/тему пару</p>
+            </li>
+            <li class="c-item">
+              <span>/ 15</span>
+              <p>Неочевидні заборони TikTok, які шкодять просуванням відео</p>
+            </li>
+            <li class="c-item">
+              <span>/ 16</span>
+              <p>5 способів органічно вписати рекламну інтеграцію</p>
+            </li>
+            <li class="c-item">
+              <span>/ 17</span>
+              <p>Репурпозинг: як з одного відео зробити 10+ нових?</p>
+            </li>
+            <li class="c-item">
+              <span>/ 18</span>
+              <p>Тригери у відео: як використовувати на початку?</p>
+            </li>
+            <li class="c-item">
+              <span>/ 19</span>
+              <p>Мої 5 принципів в сторіс для залучення та привернення уваги</p>
+            </li>
+            <li class="c-item">
+              <span>/ 20</span>
+              <p>
+                Чек-ап блогу: як перевірити його ефективність для просування
+              </p>
+            </li>
+            <li class="c-item">
+              <span>/ 21</span>
+              <p>Що таке evergreen-контент і кому він потрібен в блозі</p>
+            </li>
+            <li class="c-item">
+              <span>/ 22</span>
+              <p>Як запустити хейт до контенту</p>
+            </li>
+            <li class="c-item">
+              <span>/ 23</span>
+              <p>Тренди 2025–2026: що зійшло і на що заміняємо</p>
+            </li>
+            <li class="c-item">
+              <span>/ 24</span>
+              <p>
+                Які Reels злітять? 10 мікрорубрик вірального контенту у 2026
+              </p>
+            </li>
+            <li class="c-item">
+              <span>/ 25</span>
+              <p>Як злітите у 2026: гарячі тренди, які треба хапати одразу</p>
+            </li>
+          </ul>
+          <div class="price-box">
+            <div class="old-price">1500 грн</div>
+            <div class="new-price">1100 грн</div>
+            <button class="advent-btn" type="button">ПРИДБАТИ ДОСТУП</button>
+          </div>
+          <img
+            class="content-btn-img"
+            src="./src/img/who/who-img-btn.svg"
+            alt="img"
+          />
+        </div>
+      </section>
+      <div class="bg-wrapper">
+        <section class="advent-review">
+          <div class="container">
+            <h2 class="review-title">Кожне моє навчання</h2>
+            <h3 class="review-subtitle">дає результат</h3>
+            <div class="swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <picture
+                    ><source
+                      srcset="
+                        ./src/img/reviews/review-01-1x.jpg 1x,
+                        ./src/img/reviews/review-01-2x.jpg 2x
+                      " />
+                    <img
+                      class="review-img"
+                      src="./src/img/reviews/review-01-1x.jpg"
+                      alt="img"
+                  /></picture>
+                </div>
+                <div class="swiper-slide">
+                  <picture
+                    ><source
+                      srcset="
+                        ./src/img/reviews/review-02-1x.jpg 1x,
+                        ./src/img/reviews/review-02-2x.jpg 2x
+                      " />
+                    <img
+                      class="review-img"
+                      src="./src/img/reviews/review-02-1x.jpg"
+                      alt="img"
+                  /></picture>
+                </div>
+                <div class="swiper-slide">
+                  <picture
+                    ><source
+                      srcset="
+                        ./src/img/reviews/review-03-1x.jpg 1x,
+                        ./src/img/reviews/review-03-2x.jpg 2x
+                      " />
+                    <img
+                      class="review-img"
+                      src="./src/img/reviews/review-03-1x.jpg"
+                      alt="img"
+                  /></picture>
+                </div>
+                <div class="swiper-slide">
+                  <picture
+                    ><source
+                      srcset="
+                        ./src/img/reviews/review-04-1x.jpg 1x,
+                        ./src/img/reviews/review-04-2x.jpg 2x
+                      " />
+                    <img
+                      class="review-img"
+                      src="./src/img/reviews/review-04-1x.jpg"
+                      alt="img"
+                  /></picture>
+                </div>
+                <div class="swiper-slide">
+                  <picture
+                    ><source
+                      srcset="
+                        ./src/img/reviews/review-05-1x.jpg 1x,
+                        ./src/img/reviews/review-05-2x.jpg 2x
+                      " />
+                    <img
+                      class="review-img"
+                      src="./src/img/reviews/review-05-1x.jpg"
+                      alt="img"
+                  /></picture>
+                </div>
+                <div class="swiper-slide">
+                  <picture
+                    ><source
+                      srcset="
+                        ./src/img/reviews/review-06-1x.jpg 1x,
+                        ./src/img/reviews/review-06-2x.jpg 2x
+                      " />
+                    <img
+                      class="review-img"
+                      src="./src/img/reviews/review-06-1x.jpg"
+                      alt="img"
+                  /></picture>
+                </div>
+                <div class="swiper-slide">
+                  <picture
+                    ><source
+                      srcset="
+                        ./src/img/reviews/review-07-1x.jpg 1x,
+                        ./src/img/reviews/review-07-2x.jpg 2x
+                      " />
+                    <img
+                      class="review-img"
+                      src="./src/img/reviews/review-07-1x.jpg"
+                      alt="img"
+                  /></picture>
+                </div>
+                <div class="swiper-slide">
+                  <picture
+                    ><source
+                      srcset="
+                        ./src/img/reviews/review-08-1x.jpg 1x,
+                        ./src/img/reviews/review-08-2x.jpg 2x
+                      " />
+                    <img
+                      class="review-img"
+                      src="./src/img/reviews/review-08-1x.jpg"
+                      alt="img"
+                  /></picture>
+                </div>
+                <div class="swiper-slide">
+                  <picture
+                    ><source
+                      srcset="
+                        ./src/img/reviews/review-09-1x.jpg 1x,
+                        ./src/img/reviews/review-09-2x.jpg 2x
+                      " />
+                    <img
+                      class="review-img"
+                      src="./src/img/reviews/review-09-1x.jpg"
+                      alt="img"
+                  /></picture>
+                </div>
+                <div class="swiper-slide">
+                  <picture
+                    ><source
+                      srcset="
+                        ./src/img/reviews/review-10-1x.jpg 1x,
+                        ./src/img/reviews/review-10-2x.jpg 2x
+                      " />
+                    <img
+                      class="review-img"
+                      src="./src/img/reviews/review-10-1x.jpg"
+                      alt="img"
+                  /></picture>
+                </div>
+              </div>
+            </div>
+            <div class="review-scroll-box">
+              <img src="./src/img/rev-hand.svg" alt="hand" />
+              <p class="review-scroll-text">гортай, щоб побачити більше</p>
+            </div>
+          </div>
+        </section>
+        <section class="about-author">
+          <div class="container">
+            <div class="author-left">
+              <div class="author-tag">ХТО Я?</div>
+              <h2 class="author-name">Євгенія<br />Провьіна</h2>
+              <p class="author-desc">
+                Блогер, який стабільно зростає з 2022 року і стабільно ділиться
+                своїми прийомами залучення
+              </p>
+              <picture
+                ><source
+                  srcset="
+                    ./src/img/author/stats-1x.png 1x,
+                    ./src/img/author/stats-2x.png 2x
+                  " />
+                <img
+                  class="author-stats"
+                  src="./src/img/author/stats-1x.png"
+                  alt="img"
+              /></picture>
+            </div>
+            <div class="author-people-box">
+              <img
+                class="author-people-heart"
+                src="./src/img/author/heart.svg"
+                alt="heart"
+              />
+              <div class="author-people-inside">
+                <p class="author-audience">
+                  Маю аудиторію понад 190К в TikTok, понад 75К в Інстаграм, а
+                  мої перші відео на YouTube вже злетіли на десятки тисяч
+                  переглядів
+                </p>
+              </div>
+            </div>
+            <img
+              class="author-arrow-first"
+              src="./src/img/author/arrow.svg"
+              alt="arrow"
+            />
+            <p class="author-partners">
+              На постійній основі співпрацюю з великими українськими та
+              світовими брендами
+            </p>
+
+            <p class="author-others">та багатьма іншими</p>
+            <img
+              class="author-arrow-second"
+              src="./src/img/author/arrow.svg"
+              alt="arrow"
+            />
+            <div class="author-card">
+              <p>
+                Пишаюсь, що навчила веденню TikTok та Інстаграм
+                <span>понад 1000 людей</span>
+              </p>
+            </div>
+          </div>
+          <div class="marquee-container">
+            <img
+              class="company-img"
+              src="./src/img/author/companies/company-01.png"
+              alt="company"
+            />
+            <img
+              class="company-img"
+              src="./src/img/author/companies/company-02.png"
+              alt="company"
+            />
+            <img
+              class="company-img"
+              src="./src/img/author/companies/company-03.png"
+              alt="company"
+            />
+            <img
+              class="company-img"
+              src="./src/img/author/companies/company-04.png"
+              alt="company"
+            />
+            <img
+              class="company-img"
+              src="./src/img/author/companies/company-05.png"
+              alt="company"
+            />
+            <img
+              class="company-img"
+              src="./src/img/author/companies/company-06.png"
+              alt="company"
+            />
+            <img
+              class="company-img"
+              src="./src/img/author/companies/company-07.png"
+              alt="company"
+            />
+            <img
+              class="company-img"
+              src="./src/img/author/companies/company-08.png"
+              alt="company"
+            />
+            <img
+              class="company-img"
+              src="./src/img/author/companies/company-09.png"
+              alt="company"
+            />
+          </div>
+          <picture
+            ><source
+              srcset="
+                ./src/img/author/author-1x.png 1x,
+                ./src/img/author/author-2x.png 2x
+              " />
+            <img
+              class="author-img"
+              src="./src/img/author/author-1x.png"
+              alt="img"
+          /></picture>
+        </section>
+        <section class="faq-section">
+          <img class="faq-tree" src="./src/img/faq-tre.svg" alt="tree" />
+          <div class="container">
+            <h2 class="faq-title">q&a</h2>
+            <ul class="faq-list">
+              <li class="faq-item">
+                <div class="faq-question-box">
+                  <p class="faq-question">Коли я отримаю доступ?</p>
+                  <div class="faq-plus">
+                    <img src="./src/img/faq-plus.svg" alt="plus" />
+                  </div>
+                </div>
+                <div class="faq-divider">
+                  <p class="faq-divider-text">
+                    Доступ до каналу з навчанням ви отримаєте одразу - на емейл,
+                    який ви вкажете при покупці. Перший урок буде опубліковано 1
+                    грудня.
+                  </p>
+                </div>
+              </li>
+              <li class="faq-item">
+                <div class="faq-question-box">
+                  <p class="faq-question">У якому форматі навчання?</p>
+                  <div class="faq-plus">
+                    <img src="./src/img/faq-plus.svg" alt="plus" />
+                  </div>
+                </div>
+                <div class="faq-divider">
+                  <p class="faq-divider-text">
+                    Creator’s Advent представлений у зручному та структурованому
+                    форматі у закритому телеграм каналі. Більшість уроків йдуть
+                    у текстовому форматі, але є відеоуроки та відеоприклади.
+                  </p>
+                </div>
+              </li>
+              <li class="faq-item">
+                <div class="faq-question-box">
+                  <p class="faq-question">Чи є оплата частинами?</p>
+                  <div class="faq-plus">
+                    <img src="./src/img/faq-plus.svg" alt="plus" />
+                  </div>
+                </div>
+                <div class="faq-divider">
+                  <p class="faq-divider-text">
+                    Так, ви можете обрати оплату частинами перед покупкою.
+                  </p>
+                </div>
+              </li>
+              <li class="faq-item">
+                <div class="faq-question-box">
+                  <p class="faq-question">Як довго залишається доступ?</p>
+                  <div class="faq-plus">
+                    <img src="./src/img/faq-plus.svg" alt="plus" />
+                  </div>
+                </div>
+                <div class="faq-divider">
+                  <p class="faq-divider-text">
+                    Доступ до навчання залишається назавжди.
+                  </p>
+                </div>
+              </li>
+              <li class="faq-item">
+                <div class="faq-question-box">
+                  <p class="faq-question">Чи є зворотній звʼязок?</p>
+                  <div class="faq-plus">
+                    <img src="./src/img/faq-plus.svg" alt="plus" />
+                  </div>
+                </div>
+                <div class="faq-divider">
+                  <p class="faq-divider-text">
+                    Creator’s Advent - це самостійний формат навчання, який не
+                    передбачає зворотнього звʼязку. Якщо ви бажаєте розбір
+                    вашого кейсу та персональні рекомендації - я надаю
+                    консультації по соцмережах.
+                  </p>
+                </div>
+              </li>
+              <li class="faq-item">
+                <div class="faq-question-box">
+                  <p class="faq-question">
+                    Що робити, якщо оплата пройшла, але листа на пошті нема?
+                  </p>
+                  <div class="faq-plus">
+                    <img src="./src/img/faq-plus.svg" alt="plus" />
+                  </div>
+                </div>
+                <div class="faq-divider">
+                  <p class="faq-divider-text">
+                    Якщо оплата пройшла успішно, а листа ви не отримали -
+                    перевірте папку «Спам». Якщо там листа немає - напишіть,
+                    будь ласка, на адресу підтримки support@prorvina.com
+                  </p>
+                </div>
+              </li>
+            </ul>
+            <button class="advent-btn" type="button">ПРИДБАТИ ДОСТУП</button>
+          </div>
+        </section>
+      </div>
     </main>
-    <footer class="footer"><div class="container"></div></footer>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-left">
+          <h2 class="footer-title">Creator’s<br />Advent</h2>
+          <div class="footer-info-list">
+            <p class="footer-info">ФОП Прізвище Ім’я</p>
+            <p class="footer-info">ІПН 000000000</p>
+            <p class="footer-info">Пошта</p>
+          </div>
+        </div>
+        <div class="footer-flex">
+          <div class="footer-center">
+            <a class="footer-link" href="#">Публічна оферта</a
+            ><a class="footer-link" href="#">Політика конфіденційності</a>
+          </div>
+          <div class="footer-right">
+            <a href="#" class="footer-dev-link" >
+              Розробка сайту<br><span>Lisa Bardadym</span></a
+              >
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-infinite-marquee@1.0.12/infinite-marquee.bundle.js"></script>
+    <script src="./src/js/swiper.js" type="module"></script>
+    <script src="./src/js/marquee.js" type="module"></script>
+    <script src="./src/js/faq.js" type="module"></script>
   </body>
 </html>
