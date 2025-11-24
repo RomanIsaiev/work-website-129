@@ -275,6 +275,14 @@ document.addEventListener('DOMContentLoaded', () => {
     ease: 'power1.inOut',
   });
 
+  gsap.to('.content-btn-img', {
+    scale: 1.05,
+    duration: 1.6,
+    repeat: -1,
+    yoyo: true,
+    ease: 'power1.inOut',
+  });
+
   const reviewSection = document.querySelector('.advent-review');
 
   const reviewTl = gsap.timeline({

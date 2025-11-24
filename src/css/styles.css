@@ -467,8 +467,8 @@ body {
 .content-btn-img {
   position: absolute;
   z-index: 15;
-  left: 2rem;
-  bottom: -1rem;
+  left: 2.2rem;
+  bottom: -1.8rem;
   transform: rotate(-6deg);
   width: 6.5625rem;
   pointer-events: none;
@@ -611,15 +611,13 @@ body {
 }
 
 .advent-content-list .new-price {
-  margin-top: -1rem;
-
   color: #d9434e;
   text-align: center;
-  font-family: 'Snell Roundhand';
-  font-size: 6.3235em;
+  font-family: 'Helvetica Neue';
+  font-size: 5em;
   font-style: normal;
-  font-weight: 500;
-  line-height: 100%; /* 6.3235rem */
+  font-weight: 300;
+  line-height: 100%; /* 80px */
   letter-spacing: -0.02em;
 
   margin-bottom: 1rem;
