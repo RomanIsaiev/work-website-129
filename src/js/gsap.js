@@ -23,6 +23,16 @@ document.addEventListener('DOMContentLoaded', () => {
     '-=0.4'
   );
 
+  // 2. Title
+  tl.from(
+    '.hero .title-span',
+    {
+      scale: 0.9,
+      opacity: 0,
+    },
+    '-=0.4'
+  );
+
   // 3. Subtitle
   tl.from(
     '.advent-subtitle',
@@ -364,26 +374,6 @@ document.addEventListener('DOMContentLoaded', () => {
     '-=0.4'
   );
 
-  // === 3. People box (heart + text)
-  authorTl.from(
-    '.about-author .author-people-box',
-    {
-      opacity: 0,
-      y: 25,
-    },
-    '-=0.4'
-  );
-
-  // === 4. First arrow
-  authorTl.from(
-    '.about-author .author-arrow-first',
-    {
-      opacity: 0,
-      y: 20,
-    },
-    '-=0.3'
-  );
-
   // === 5. Partners text
   authorTl.from(
     '.about-author .author-partners',
@@ -397,16 +387,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // === 6. Others text
   authorTl.from(
     '.about-author .author-others',
-    {
-      opacity: 0,
-      y: 20,
-    },
-    '-=0.4'
-  );
-
-  // === 7. Second arrow
-  authorTl.from(
-    '.about-author .author-arrow-second',
     {
       opacity: 0,
       y: 20,
@@ -476,29 +456,10 @@ document.addEventListener('DOMContentLoaded', () => {
     '-=0.4'
   );
 
-  // === 4. Tree image (right) ===
-  faqTl.from(
-    '.faq-section .faq-tree',
-    {
-      opacity: 0,
-      y: 40,
-    },
-    '-=0.7'
-  );
-
   // === 5. CTA Pulse (unique for this section) ===
   gsap.to('.faq-section .advent-btn', {
     scale: 1.04,
     duration: 1.7,
-    repeat: -1,
-    yoyo: true,
-    ease: 'power1.inOut',
-  });
-
-  // === 6. Animated plus icons (very subtle wobble) ===
-  gsap.to('.faq-section .faq-plus img', {
-    rotate: 5,
-    duration: 1.4,
     repeat: -1,
     yoyo: true,
     ease: 'power1.inOut',

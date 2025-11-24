@@ -115,10 +115,20 @@ body {
   letter-spacing: -0.02em;
 }
 
-.hero .advent-title .title-span {
-  display: block;
+.hero .title-span {
+  margin-top: -0.5rem;
+
   position: relative;
-  z-index: 3;
+  z-index: 10;
+  color: #6c723b;
+  font-family: 'Snell Roundhand';
+  font-size: 4.7309em;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 90%; /* 68.124px */
+  letter-spacing: -0.02em;
+
+  margin-bottom: 2.25rem;
 }
 
 .hero .advent-subtitle {
@@ -179,16 +189,15 @@ body {
   right: 0;
   bottom: 0;
 
-  width: 14rem;
-  height: 35.9375rem;
+  width: 12.8rem;
+  height: 35rem;
 }
 
 .hero-img.is-2 {
-  z-index: 2;
   width: 6.5rem;
   height: 6.6875rem;
   left: -1rem;
-  top: 14rem;
+  top: 13rem;
 
   transform: rotate(-10deg);
 }
@@ -263,7 +272,7 @@ body {
 
 .advent-format .format-frame {
   width: 22.5rem;
-  height: 24.125rem;
+  height: 24rem;
 
   padding: 4.125rem 2.5rem 4.1875rem;
 
@@ -277,6 +286,7 @@ body {
   (min-resolution: 192dpi),
   (min-resolution: 2dppx) {
   .advent-format .format-frame {
+    height: 23.6rem;
     background-image: url(../img/format/frame-2x.png);
   }
 }
@@ -307,6 +317,7 @@ body {
 
 .advent-format .highlight {
   color: #fff7f2;
+  font-weight: 500;
 }
 
 .advent-format .frame-text.margin {
@@ -751,8 +762,14 @@ body {
   margin-bottom: 1.25rem;
 }
 
+.about-author .author-desc span {
+  font-weight: 500;
+}
+
 .author-stats {
-  width: 12.25rem;
+  position: relative;
+  z-index: 5;
+  width: 14.25rem;
   margin-bottom: 10.6875rem;
 }
 
@@ -765,7 +782,7 @@ body {
   transform: rotate(-6deg);
   position: absolute;
   right: -2rem;
-  top: 23rem;
+  top: 25rem;
 }
 
 .author-people-inside {
@@ -794,6 +811,10 @@ body {
   max-width: 18.9375rem;
 }
 
+.author-audience span {
+  font-weight: 500;
+}
+
 .author-arrow-first {
   margin-bottom: 1.45rem;
   width: 4.1875rem;
@@ -809,7 +830,7 @@ body {
   line-height: 110%; /* 28.6px */
   letter-spacing: -0.02em;
 
-  padding-bottom: 10.25rem;
+  padding-bottom: 7rem;
 }
 
 .author-others {
@@ -834,46 +855,21 @@ body {
 
 .marquee-container {
   position: absolute;
-  top: 51rem;
+  top: 52rem;
   display: flex;
   flex-direction: row;
+  align-items: center;
   width: 100%;
 }
 
 .company-img {
   flex-shrink: 0;
+  max-height: 3.875rem;
+  max-width: 10.875rem;
 }
 
 .horizontal-marquee-inner {
   flex-shrink: 0;
-}
-
-.company-img:nth-child(1) {
-  width: 1.8125rem;
-}
-.company-img:nth-child(2) {
-  width: 10.875rem;
-}
-.company-img:nth-child(3) {
-  width: 8.5rem;
-}
-.company-img:nth-child(4) {
-  width: 10.5rem;
-}
-.company-img:nth-child(5) {
-  width: 5.9375rem;
-}
-.company-img:nth-child(6) {
-  width: 4.375rem;
-}
-.company-img:nth-child(7) {
-  width: 7.1875rem;
-}
-.company-img:nth-child(8) {
-  width: 13.875rem;
-}
-.company-img:nth-child(9) {
-  width: 7.375rem;
 }
 
 .author-arrow-second {
@@ -923,6 +919,8 @@ body {
 }
 
 .faq-section .faq-title {
+  position: relative;
+  z-index: 1;
   color: #fbc5c6;
   text-align: end;
   font-family: 'Snell Roundhand';
@@ -1009,8 +1007,9 @@ body {
 .faq-tree {
   position: absolute;
   left: 0;
-  top: 2rem;
+  top: 2.5rem;
   width: 13.3125rem;
+  z-index: 5;
 }
 
 /* footer */
@@ -1037,7 +1036,7 @@ body {
   font-size: 3.5774em;
   font-style: normal;
   font-weight: 500;
-  line-height: 90%; /* 51.515px */
+  line-height: 75%; /* 51.515px */
   letter-spacing: -0.02em;
 }
 
