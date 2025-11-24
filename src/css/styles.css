@@ -186,11 +186,11 @@ body {
 
 .hero-img {
   position: absolute;
-  right: 0;
+  right: -0.6rem;
   bottom: 0;
 
-  width: 12.8rem;
-  height: 35rem;
+  width: 14.6rem;
+  height: auto;
 }
 
 .hero-img.is-2 {

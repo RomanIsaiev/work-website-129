@@ -413,18 +413,6 @@ document.addEventListener('DOMContentLoaded', () => {
     ease: 'power1.inOut',
   });
 
-  // === ARROWS wobble ===
-  gsap.to(
-    '.about-author .author-arrow-first, .about-author .author-arrow-second',
-    {
-      y: 8,
-      duration: 1.5,
-      repeat: -1,
-      yoyo: true,
-      ease: 'power1.inOut',
-    }
-  );
-
   const faqSection = document.querySelector('.faq-section');
 
   const faqTl = gsap.timeline({

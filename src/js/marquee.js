@@ -1,8 +1,8 @@
 new InfiniteMarquee({
   element: '.marquee-container',
-  speed: 10000,
+  speed: 30000,
   smoothEdges: false,
-  direction: 'right',
+  direction: 'left',
   fullContainer: false,
   spaceBetween: '30px',
 });
